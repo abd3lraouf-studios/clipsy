@@ -3,6 +3,13 @@
 Each version of Clipsy and what it brings. Clipsy updates itself: it checks
 for a new version in the background, installs it and asks you to restart.
 
+## 1.0.2
+
+- **Notifications in the right corner on Windows.** Clipsy's cards showed at
+  the screen's top left whatever corner was chosen. They now show where
+  chosen, and unless you choose, in the bottom right, where Windows' own
+  notifications are.
+
 ## 1.0.1
 
 - **Finding Clipsy's icon on Windows.** Windows puts every new app's icon
