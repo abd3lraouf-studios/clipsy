@@ -57,6 +57,10 @@ its releases, the feed the app updates itself from, and its changelog.
   or Off.
 
 <p align="center">
+    <img src="art/readme/screenshot-cards.png" alt="Clipsy's notification cards: a copy, a paste that needs permission, and an update ready to restart" width="380">
+</p>
+
+<p align="center">
     <img src="art/readme/screenshot-settings.png" alt="Clipsy Settings: the Notifications page with a live preview and the corner picker" width="80%">
 </p>
 
@@ -135,6 +139,9 @@ not in a public issue.
 
 Clipsy's source is not public, so this repository takes issues, not pull
 requests.
+
+<!-- BEGIN abd3lraouf-studios:press -->
+<!-- END abd3lraouf-studios:press -->
 
 ## Credits
 
