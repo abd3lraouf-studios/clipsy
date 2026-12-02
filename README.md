@@ -141,6 +141,14 @@ Clipsy's source is not public, so this repository takes issues, not pull
 requests.
 
 <!-- BEGIN abd3lraouf-studios:press -->
+## Press & marketing assets
+
+Clipsy is a clipboard manager for macOS and Windows. It keeps what you copy, text, links, images and files, each with the app it came from; opens at Ctrl+Alt+V on Windows or ⇧⌘C on a Mac; finds anything as you type; and pastes it into the app you were in. Your history stays on your computer. It is free.
+
+**Naming.** Written "Clipsy": one word, capital C. Clipsy follows the way of working of Maccy, by Alex Rodionov, and is not affiliated with it.
+
+The press kit — icons, screen art, boilerplate, the fact sheet and a downloadable
+archive — is at **[abd3lraouf.dev/press/clipsy/](https://abd3lraouf.dev/press/clipsy/)**.
 <!-- END abd3lraouf-studios:press -->
 
 ## Credits
