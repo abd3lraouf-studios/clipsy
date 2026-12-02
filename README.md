@@ -88,7 +88,7 @@ Download the file for your system from the
 | System | Runs on | File | Notes |
 |---|---|---|---|
 | **macOS** | macOS 13 or later, Apple silicon and Intel | `clipsy-<version>.dmg` | Signed and notarized by Apple. Open the disk image and drag Clipsy to Applications. To paste for you, Clipsy asks for Accessibility access the first time. |
-| **Windows** | Windows 10 or later, x64 or ARM64 | `clipsy-setup-<version>-amd64.exe`, `-arm64.exe` | Installs for you alone, in `%LOCALAPPDATA%\Programs\Clipsy`, with no administrator prompt. Remove it in Settings › Apps. **Not code-signed yet**, so SmartScreen warns: see below. |
+| **Windows** | Windows 10 or later, x64 or ARM64 | `clipsy-setup-<version>-amd64.exe`, `-arm64.exe` | Installs for you alone, in `%LOCALAPPDATA%\Programs\Clipsy`, with no administrator prompt. Remove it in Settings › Apps. Its icon starts under **^** in the taskbar, as every new app's does: drag it beside the clock to keep it in view. **Not code-signed yet**, so SmartScreen warns: see below. |
 
 ### One-line install
 

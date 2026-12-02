@@ -3,6 +3,14 @@
 Each version of Clipsy and what it brings. Clipsy updates itself: it checks
 for a new version in the background, installs it and asks you to restart.
 
+## 1.0.1
+
+- **Finding Clipsy's icon on Windows.** Windows puts every new app's icon
+  under the taskbar's **^**, and no app may move itself out. Clipsy's
+  welcome now says where its icon is, and Settings › General has a
+  **Taskbar icon** row that opens Windows' Taskbar settings, where
+  **Other system tray icons** shows it beside the clock.
+
 ## 1.0.0
 
 The first release of Clipsy: your clipboard history, a key away, on macOS
